@@ -40,3 +40,9 @@ for i in range(1, n):
         print("*", end="")
 
     print()
+count=0
+nums=[2,3,8,9,10]
+for i in nums:
+    if i%2==1:
+        count+=1
+print(count)
