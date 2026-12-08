@@ -46,3 +46,9 @@ for i in nums:
     if i%2==1:
         count+=1
 print(count)
+factoral=1
+nums=5
+while nums>0:
+    factoral*=nums
+    nums-=1
+print(factoral)
