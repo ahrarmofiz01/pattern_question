@@ -47,7 +47,7 @@ for i in nums:
         count+=1
 print(count)
 factoral=1
-nums=6
+nums=4
 while nums>0:
     factoral*=nums
     nums-=1
